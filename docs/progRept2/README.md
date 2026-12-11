@@ -7,7 +7,7 @@ eight published EDA figures are preserved. PPR2 adds validation and models, not 
 ## Data and scope
 
 - Public source: https://www.kaggle.com/datasets/datasnaek/youtube-new
-- Only USvideos.csv and US_category_id.json are extracted; checksums are enforced.
+- Only USvideos.csv and US_category_id.json are used by the analysis; checksums are enforced. The downloader can extract other regional files from the upstream archive.
 - Cleaning is shared with the merged R port through analysis/data_core.R (base R).
   Counts: 40949 -> 40926 -> 40878 -> 40876 snapshots
   -> 6348 unique videos, across 2198 channels after cleaning.
@@ -79,7 +79,7 @@ may predict outside the unit interval. Disabled interactions imply structural ze
 
 analysis/output/ppr2/ contains cleaned metadata, all OOF predictions, fold assignments,
 metrics, selected parameters, time splits, cluster estimates, checkpoints and manifests.
-It is gitignored. report/ppr2_tables/ and report/figures/ppr2/ contain the generated,
+Portable CSV results and run/audit text are committed for public verification; fitted checkpoints remain gitignored. report/ppr2_tables/ and report/figures/ppr2/ contain the generated,
 report-ready subset. Do not hand-edit generated numbers to change a reported conclusion.
 
 Fold checkpoints include analysis/data_core.R in their code/data fingerprints and are

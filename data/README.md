@@ -4,9 +4,9 @@ Raw input for this project is the Kaggle **"Trending YouTube Video Statistics"**
 dataset: daily snapshots of the videos that appeared on YouTube's Trending tab, for
 several regions, plus a per-region category-id lookup.
 
-The large raw files are **not tracked in git** (see `.gitignore`). This README records
+The raw files are **not tracked in git** (see `.gitignore`). This README records
 what to download and how to verify it, so the project stays reproducible without
-committing ~515 MB of third-party data.
+redistributing third-party raw data. Only the two US input files are required.
 
 ## Files used by the analysis
 
@@ -15,29 +15,11 @@ committing ~515 MB of third-party data.
 | `USvideos.csv` | 62,756,152 | `09b4eb71295752705e472ebefeac9d2afab4177b7a818af795dea62744a48eb2` |
 | `US_category_id.json` | 8,496 | `2e892c5a5e48d284e40fd37de0313912264041aef8833e5323bd2b2fd08c7e25` |
 
-Only the **US** files are read by the current code (`analysis/*.R`). The other regions
-are present locally and may be used for a later multi-region extension.
-
-## Full local inventory
-
-| File | Bytes | | File | Bytes |
-|---|---:|---|---|---:|
-| `CAvideos.csv` | 64,067,991 | | `CA_category_id.json` | 7,911 |
-| `DEvideos.csv` | 63,040,138 | | `DE_category_id.json` | 7,911 |
-| `FRvideos.csv` | 51,424,708 | | `FR_category_id.json` | 7,911 |
-| `GBvideos.csv` | 53,213,441 | | `GB_category_id.json` | 8,225 |
-| `INvideos.csv` | 59,600,439 | | `IN_category_id.json` | 8,225 |
-| `JPvideos.csv` | 28,740,747 | | `JP_category_id.json` | 8,225 |
-| `KRvideos.csv` | 34,835,868 | | `KR_category_id.json` | 8,225 |
-| `MXvideos.csv` | 45,191,541 | | `MX_category_id.json` | 8,225 |
-| `RUvideos.csv` | 76,268,286 | | `RU_category_id.json` | 8,225 |
-| `USvideos.csv` | 62,756,152 | | `US_category_id.json` | 8,496 |
-
-Total: ~515 MiB.
+Only the **US** files are read by the current code (`analysis/*.R`). Other regional files are not needed for this analysis.
 
 ## How to obtain
 
-Preferred: run the fetcher, which downloads and unpacks everything into this folder and
+Preferred: run the fetcher, which downloads the archive, extracts its regional CSV/JSON files into this folder, and
 verifies the checksums:
 
 ```sh
@@ -53,9 +35,13 @@ Equivalent manual alternatives: `kagglehub.dataset_download("datasnaek/youtube-n
 `curl -L -o youtube-new.zip https://www.kaggle.com/api/v1/datasets/download/datasnaek/youtube-new`
 followed by unzipping the `*videos.csv` / `*_category_id.json` files flat into `data/`.
 
-> **Citation check:** the project proposal credits the dataset to "Mitchell Jolly", but
-> the 16-column / 40,949-row / Nov 2017–Jun 2018 regional release matches the
-> `datasnaek/youtube-new` listing. Confirm the exact attribution before the final report.
+## Attribution
+
+The canonical source for the files and checksums above is the
+[`datasnaek/youtube-new`](https://www.kaggle.com/datasets/datasnaek/youtube-new)
+release. Early proposal wording used a different attribution; the final report
+uses this dataset listing. Refer to the upstream listing for data licensing and
+citation terms; this repository does not grant rights to third-party data.
 
 ## Verify integrity
 
