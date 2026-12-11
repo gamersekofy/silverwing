@@ -1,0 +1,31 @@
+R version 4.6.1 (2026-06-24)
+Platform: x86_64-pc-linux-gnu
+Running under: NixOS 26.11 (Zokor)
+
+Matrix products: default
+BLAS/LAPACK: /nix/store/25fsigqyn8wpkjavqf74zcvlcrfzma4c-blas-3/lib/libblas.so.3;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C
+ [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C
+
+time zone: America/Los_Angeles
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.1 tools_4.6.1    rpart_4.1.27
+rpart 4.1.27
+seed 20261111
+analysis/data_core.R 72e371df7fa93f24c97b626c1a0ef2b8
+analysis/ppr2_data.R aff0f6b2ebb85318bde57f84602e8221
+analysis/ppr2_models.R 5dbc44c9a9452d8767cfe84b8f3d571a
+analysis/ppr2_run.R 82d398b66e43ab251368efacfca58905
+data/USvideos.csv 5feaab773f0eba391483737a7eb4e758
+data/US_category_id.json 1a8efb197b19e430c4e04f1df946120b

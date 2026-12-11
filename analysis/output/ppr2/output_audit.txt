@@ -1,0 +1,5 @@
+PASS: saved grouped folds, unique OOF coverage, and response identities.
+PASS: independent residual-moment regression metrics and ROC area.
+PASS: training-only class cutoffs, confusion totals, and temporal membership.
+Bagging log prediction RMS change (100 -> 200): 0.086716
+Bagging probability RMS change (100 -> 200): 0.019232
